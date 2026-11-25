@@ -1,0 +1,1 @@
+hola print{/bin/zsh} {}

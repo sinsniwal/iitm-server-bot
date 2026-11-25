@@ -128,3 +128,14 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
+
+# Auto-added ignore rules
+.DS_Store
+.env.*
+*.env
+*.pem
+*.key
+secrets.toml
+client_secrets*.json
+.venv/
+node_modules/
